@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>דוח בדיקת אבטחה · {{SYSTEM_NAME}} · {{DATE}}</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6ecd9;color:#0c1428;font:17px/1.7 "Heebo",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+header,footer{background:#0b1326;color:#fbf7ee}
+header{border-bottom:2px solid #e6c364;padding:12px 0 14px}
+.w,main{max-width:820px;margin:0 auto;padding-inline:18px}
+main{padding-top:4px;padding-bottom:36px}
+a{color:inherit}
+.logo{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:18px;font-weight:800}
+.logo svg{width:40px;height:31px;flex:none}.logo span{line-height:1.2}.logo small{display:block;font-size:12px;font-weight:400;color:#e6c364;line-height:1.4}
+h1{font-size:23px;line-height:1.25;margin:12px 0 2px;color:#e6c364}h2{font-size:22px;margin:30px 0 8px;color:#17213d;border-bottom:3px solid #e6c364;display:inline-block}
+h2+*{margin-top:4px}
+.sub{color:#c5cfe8;margin:0;font-size:14px}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 14px}
+.sum div{background:#fffdf8;border-radius:12px;padding:10px 14px;border-top:5px solid;line-height:1.35}
+.sum b{display:block;font-size:34px}
+.sum .hi{border-color:#b91c1c}.sum .mid{border-color:#b45309}.sum .lo{border-color:#1d4ed8}
+.hi b{color:#b91c1c}.mid b{color:#b45309}.lo b{color:#1d4ed8}
+.note{background:#fffdf8;border:2px solid #e6c364;border-radius:12px;padding:12px 16px}
+.f{background:#fffdf8;border-radius:12px;padding:14px 18px;margin:12px 0;border-inline-start:6px solid #5b6478}
+.f.hi{border-inline-start-color:#b91c1c}.f.mid{border-inline-start-color:#b45309}.f.lo{border-inline-start-color:#1d4ed8}
+.f h3{margin:0 0 6px;font-size:19px;line-height:1.35}.f .lvl{font-size:13px;font-weight:700;border-radius:20px;padding:0 10px;background:#f1e6cc;margin-inline-start:8px;white-space:nowrap}
+.f dl{margin:0}.f dt{font-weight:800;margin-top:8px;color:#1f6070}.f dd{margin:0}
+.where{direction:ltr;text-align:left;font-family:Consolas,monospace;font-size:14px;background:#f1e6cc;border-radius:8px;padding:4px 10px;display:inline-block;margin-top:4px;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;background:#fffdf8}td,th{border-bottom:1px solid #e2d5b6;padding:8px 10px;text-align:start;vertical-align:top}th{background:#17213d;color:#fbf7ee;font-size:14px}
+li{margin:.3em 0}
+footer{border-top:2px solid #e6c364;padding:16px 0 18px;text-align:center}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;column-gap:22px;row-gap:2px;margin-bottom:8px;font-size:15px}
+.btns a{color:#e6c364;font-weight:700;text-decoration:none;padding:4px 0}.btns a:hover{text-decoration:underline}
+footer p{margin:0;font-size:12px;line-height:1.6;color:#9aa6c4}
+</style></head><body><header><div class="w">
+<a class="logo" href="https://hamentor.co.il/" target="_blank" rel="noopener noreferrer"><svg viewBox="1210 0 792 616" aria-hidden="true"><g fill="#1d4ed8"><g id="hm"><path d="M1250 118C1290 40 1345 2 1410 2C1470 2 1530 25 1585 60L1519 110C1470 76 1420 57 1370 57C1320 58 1285 80 1250 118Z"/><path d="M1370 80C1270 110 1212 205 1212 307C1212 420 1275 515 1370 535C1320 490 1290 400 1290 307C1290 210 1320 125 1370 80Z"/><path d="M1452 210C1540 115 1680 2 1800 2C1875 2 1930 55 1962 118C1925 80 1885 57 1840 57C1760 57 1685 120 1605 190C1550 192 1500 197 1452 210Z"/><path d="M1650 170L1690 142C1715 162 1740 188 1760 210C1725 192 1690 178 1650 170Z"/></g><use href="#hm" transform="rotate(180 1606 307)"/></g><path fill="#b4530a" d="M1370 307C1430 238 1515 191 1606 191C1697 191 1782 238 1841 307C1782 377 1697 424 1606 424C1515 424 1430 377 1370 307Z"/><circle cx="1606" cy="307" r="94" fill="#fff"/><circle cx="1606" cy="307" r="64" fill="#1d4ed8"/><circle cx="1643" cy="272" r="25" fill="#fff"/></svg><span>המנטור<small>מובילים את השינוי · אנושי וטכנולוגי</small></span></a>
+<h1>דוח בדיקת אבטחה</h1>
+<p class="sub">{{SYSTEM_NAME}} · נבדק בתאריך {{DATE}} · בדיקה לקריאה בלבד, שום דבר לא שונה</p>
+</div></header><main>
+
+<div class="sum">
+  <div class="hi"><b>{{COUNT_HIGH}}</b>ממצאים ברמה גבוהה</div>
+  <div class="mid"><b>{{COUNT_MEDIUM}}</b>ממצאים ברמה בינונית</div>
+  <div class="lo"><b>{{COUNT_LOW}}</b>ממצאים ברמה נמוכה</div>
+</div>
+<div class="note"><b>איך לקרוא את הדוח.</b> הדוח אומר מה נבדק ומה נמצא. הוא לא אומר שהמערכת מאובטחת. את ההחלטה על כל ממצא מקבלים אתם, ואת הבדיקות שבסוף הדוח רק אתם יכולים לעשות.</div>
+
+<h2>מה מצאתי</h2>
+<!-- חוזרים על הבלוק הבא לכל ממצא. המחלקה: hi לגבוה, mid לבינוני, lo לנמוך -->
+<div class="f {{LEVEL_CLASS}}">
+  <h3>{{FINDING_TITLE}}<span class="lvl">{{LEVEL_HE}}</span></h3>
+  <dl>
+    <dt>מה מצאתי</dt><dd>{{WHAT}}<br><span class="where">{{FILE_AND_LINE}}</span></dd>
+    <dt>מי יכול לנצל את זה, וכמה זה קל</dt><dd>{{WHO_AND_HOW_EASY}}</dd>
+    <dt>מה אפשר להחליט</dt><dd>{{OPTIONS_AND_RECOMMENDATION}}</dd>
+  </dl>
+</div>
+<!-- אם אין ממצאים בכלל, כותבים במקום הבלוקים: "לא מצאתי בעיות בבדיקות שעשיתי. זה לא אומר שאין." -->
+
+<h2>מה בדקתי</h2>
+<table>
+<tr><th>הבדיקה</th><th>התוצאה</th></tr>
+<tr><td>כניסה</td><td>{{R1}}</td></tr>
+<tr><td>מי רואה מה</td><td>{{R2}}</td></tr>
+<tr><td>קבצים</td><td>{{R3}}</td></tr>
+<tr><td>מפתחות וסודות</td><td>{{R4}}</td></tr>
+<tr><td>קלט וסוכנים</td><td>{{R5}}</td></tr>
+<tr><td>חבילות</td><td>{{R6}}</td></tr>
+<tr><td>שימוש ועלויות</td><td>{{R7}}</td></tr>
+<tr><td>פרטיות ופרסום</td><td>{{R8}}</td></tr>
+</table>
+
+<h2>מה לא בדקתי</h2>
+<ul>{{NOT_CHECKED_ITEMS}}</ul>
+
+<h2>בדיקות שרק אתם יכולים לעשות</h2>
+<ul>
+<li>פותחים חלון גלישה פרטית, ומדביקים את הכתובת של כל מסך שאמור להיות סגור. צריך להופיע מסך כניסה. מסך כניסה שמופיע עוד לא מוכיח שהמידע עצמו מוגן.</li>
+<li>נכנסים עם משתמש שני, ובודקים שהוא לא רואה את הנתונים ואת הקבצים של הראשון.</li>
+<li>לוחצים "שכחתי סיסמה", ובודקים שמגיע מייל ושהקישור עובד.</li>
+<li>מריצים את סורק האבטחה של כלי הבנייה, וקוראים כל ממצא.</li>
+<li>אם יש במערכת מידע של לקוחות, תשלומים או מידע רגיש: פונים לאיש מקצוע.</li>
+</ul>
+</main>
+<footer><div class="w">
+<div class="btns"><a href="https://hamentor.co.il/" target="_blank" rel="noopener noreferrer">לאתר המנטור</a><a href="https://hamentor.co.il/academy/" target="_blank" rel="noopener noreferrer">לאקדמיה של המנטור</a><a href="https://events.hamentor.co.il/membership/Aiclub" target="_blank" rel="noopener noreferrer">הצטרפות חינם למועדון הבינה</a></div>
+<p>נוצר על ידי הסקיל "בודק אבטחה" מהקורס "מרעיון לפתרון", המנטור. הדוח הוא עזר לבדיקה, ולא תחליף לבדיקה של איש מקצוע.</p>
+</div></footer>
+</body></html>
